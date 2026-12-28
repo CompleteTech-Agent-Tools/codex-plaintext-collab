@@ -1,0 +1,5 @@
+for: CompleteTech-Agent-Tools/codex-plaintext-collab
+subtitle: Readable subagent messages for Codex CLI
+chips:
+  key:
+  - New messages only
