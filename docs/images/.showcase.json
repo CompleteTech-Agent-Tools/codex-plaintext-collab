@@ -1,0 +1,147 @@
+{
+ "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "evidence": {
+  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "inputs": {
+   "description": "Build a patched Codex CLI that keeps new subagent messages in plaintext, with update-aware install and verify scripts.",
+   "icon_sha256": "1f9e5ae38773486fc3a54b4659e2657ab54c24f2bc45bf6829ed9cbc519cf92a",
+   "language": "Shell",
+   "license": "MIT",
+   "override_sha256": "4693f42c9ea9e7842b2d6831122c0cc164d74cb784d1fc8b87b7afa4a592baea",
+   "owner": "CompleteTech-Agent-Tools",
+   "repo": "codex-plaintext-collab",
+   "topics": [
+    "codex",
+    "coding-agents",
+    "complete-tech-ai-research",
+    "completetech",
+    "multi-agent",
+    "patch",
+    "shell",
+    "workspace"
+   ],
+   "type": "workspace",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "ebf462143a533faac1a146c580f0dc07992712222fffd797f256746c03069092"
+   },
+   "assets/banner.jpg": {
+    "sha256": "8f2d7e9612cd60e5fd356a02dfc1bcdeb31181897f72784a42d8d982e8e5b3f8"
+   },
+   "docs/images/banner.png": {
+    "sha256": "83f6da99d0680c5c1e56504c4fad55ef5dee5f1d439a57ed3cd1e27a5828cf74"
+   },
+   "docs/images/card.svg": {
+    "sha256": "0743d902acccaab80e8c9e715a4ad304ab840d523d7868b854f0027aaedf2abf"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "a98a317b1777f52beb7e371dbf5c810387c4c66af57e285db08562786da44e0c",
+ "inputs": {
+  "description": "Build a patched Codex CLI that keeps new subagent messages in plaintext, with update-aware install and verify scripts.",
+  "icon_sha256": "1f9e5ae38773486fc3a54b4659e2657ab54c24f2bc45bf6829ed9cbc519cf92a",
+  "language": "Shell",
+  "license": "MIT",
+  "override_sha256": "4693f42c9ea9e7842b2d6831122c0cc164d74cb784d1fc8b87b7afa4a592baea",
+  "owner": "CompleteTech-Agent-Tools",
+  "repo": "codex-plaintext-collab",
+  "topics": [
+   "codex",
+   "coding-agents",
+   "complete-tech-ai-research",
+   "completetech",
+   "multi-agent",
+   "patch",
+   "shell",
+   "workspace"
+  ],
+  "type": "workspace",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 167200,
+   "chips": [
+    {
+     "box": [
+      520,
+      241.5,
+      214.3,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "New messages only"
+    },
+    {
+     "box": [
+      746.3,
+      241.5,
+      76.0,
+      38
+     ],
+     "kind": "attr",
+     "source": "meta",
+     "text": "Shell"
+    },
+    {
+     "box": [
+      834.3,
+      241.5,
+      63.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "license",
+     "text": "MIT"
+    }
+   ],
+   "fingerprint": "a98a317b1777f52beb7e371dbf5c810387c4c66af57e285db08562786da44e0c",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1368813565,
+   "scale": 2,
+   "sha256": "83f6da99d0680c5c1e56504c4fad55ef5dee5f1d439a57ed3cd1e27a5828cf74"
+  },
+  "card.svg": {
+   "bytes": 24448,
+   "fingerprint": "a98a317b1777f52beb7e371dbf5c810387c4c66af57e285db08562786da44e0c",
+   "repository_id": 1368813565,
+   "sha256": "0743d902acccaab80e8c9e715a4ad304ab840d523d7868b854f0027aaedf2abf"
+  }
+ },
+ "provenance": {
+  "fingerprint": "a98a317b1777f52beb7e371dbf5c810387c4c66af57e285db08562786da44e0c",
+  "first_run_at": "2026-12-28T23:09:18Z",
+  "last_changed_at": "2026-12-28T23:09:18Z",
+  "last_run_at": "2026-12-28T23:09:18Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "assets/banner.jpg",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "CompleteTech-Agent-Tools/codex-plaintext-collab",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
